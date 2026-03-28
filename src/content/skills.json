@@ -1,0 +1,19 @@
+{
+  "Front-End": [
+    { "name": "React / Next.js", "level": 5 },
+    { "name": "Tailwind CSS", "level": 5 },
+    { "name": "TypeScript", "level": 4 },
+    { "name": "HTML5 Canvas", "level": 3 }
+  ],
+  "Back-End": [
+    { "name": "Node.js / Express", "level": 4 },
+    { "name": "PostgreSQL", "level": 3 },
+    { "name": "MongoDB", "level": 4 },
+    { "name": "Prisma", "level": 3 }
+  ],
+  "Tools & Others": [
+    { "name": "Git & GitHub", "level": 5 },
+    { "name": "Antigravity", "level": 5 },
+    { "name": "MS EXCEL", "level": 5 }
+  ]
+}
